@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFDF5"
+    android:fitsSystemWindows="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="32dp">
+
+            <!-- HEADER -->
+            <TextView
+                android:id="@+id/tvJudul"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/makanan_favorit_saya"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:background="#BF360C"
+                android:paddingVertical="18dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- FOTO MAKANAN -->
+            <ImageView
+                android:id="@+id/imgMakanan"
+                android:layout_width="0dp"
+                android:layout_height="220dp"
+                android:src="@drawable/makanan"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/foto_makanan"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tvJudul"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- NAMA MAKANAN -->
+            <TextView
+                android:id="@+id/tvNamaMakanan"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/rendang_sapi"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#BF360C"
+                android:layout_marginTop="12dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/imgMakanan"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- ASAL -->
+            <TextView
+                android:id="@+id/tvAsal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/asal_sumatera_barat_indonesia"
+                android:textSize="14sp"
+                android:textColor="#555555"
+                android:layout_marginTop="6dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tvNamaMakanan"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- HARGA -->
+            <TextView
+                android:id="@+id/tvHarga"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/harga_rp_35_000_rp_75_000"
+                android:textSize="14sp"
+                android:textColor="#555555"
+                android:layout_marginTop="4dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tvAsal"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- DIVIDER -->
+            <View
+                android:id="@+id/divider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:background="#FFCCBC"
+                android:layout_marginTop="12dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tvHarga"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- LABEL DESKRIPSI -->
+            <TextView
+                android:id="@+id/tvLabelDeskripsi"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/mengapa_saya_suka"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#BF360C"
+                android:layout_marginTop="12dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/divider"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- DESKRIPSI -->
+            <TextView
+                android:id="@+id/tvDeskripsi"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/rendang_adalah_masakan_khas_minangkabau_yang_kaya_rempah_dan_dimasak_dalam_waktu_lama_hingga_bumbu_meresap_sempurna_saya_menyukai_rendang_karena_cita_rasanya_yang_kompleks_perpaduan_pedas_gurih_dan_sedikit_manis_dari_santan_yang_mengental_n_nkeunikannya_terletak_pada_proses_memasak_yang_bisa_memakan_waktu_4_8_jam_menghasilkan_daging_empuk_yang_tidak_mudah_basi_rendang_terpilih_sebagai_salah_satu_makanan_terlezat_di_dunia_versi_cnn_travel_setiap_gigitan_membawa_kehangatan_rempah_seperti_serai_lengkuas_dan_cabai_yang_berpadu_sempurna"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintWidth_max="600dp"
+                app:layout_constraintTop_toBottomOf="@id/tvLabelDeskripsi"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- DIVIDER 2 -->
+            <View
+                android:id="@+id/divider2"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:background="#FFCCBC"
+                android:layout_marginTop="12dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tvDeskripsi"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- LABEL PROFIL -->
+            <TextView
+                android:id="@+id/tvLabelProfil"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/tentang_saya"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#BF360C"
+                android:layout_marginTop="12dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintTop_toBottomOf="@id/divider2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- FOTO PROFIL -->
+            <ImageView
+                android:id="@+id/imgProfil"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/profil"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/foto_profil"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tvLabelProfil"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <!-- INFO PROFIL -->
+            <TextView
+                android:id="@+id/tvNamaProfil"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/muhammad_ragil_hardika_nmahasiswa_d3_sistem_informasi_nupn_veteran_jakarta_nnim_2410501103"
+                android:textSize="13sp"
+                android:textColor="#444444"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintTop_toTopOf="@id/imgProfil"
+                app:layout_constraintBottom_toBottomOf="@id/imgProfil"
+                app:layout_constraintStart_toEndOf="@id/imgProfil"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- BUTTON DESTINASI -->
+            <Button
+                android:id="@+id/btnDestinasi"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/tujuan_destinasi_wisata_impian"
+                android:textSize="14sp"
+                android:backgroundTint="#BF360C"
+                android:paddingVertical="14dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginHorizontal="16dp"
+                app:layout_constraintWidth_max="320dp"
+                app:layout_constraintTop_toBottomOf="@id/imgProfil"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MakananFavorit"
+        parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryVariant">#BF360C</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <!-- Theme Splash: fullscreen tanpa ActionBar -->
+    <style name="Theme.MakananFavorit.Splash"
+        parent="Theme.MakananFavorit">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+</resources>

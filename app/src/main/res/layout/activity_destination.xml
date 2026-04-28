@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:id="@+id/tvJudulDestinasi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/destinasi_wisata_impian"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="#01579B"
+            android:paddingVertical="18dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- FOTO WISATA -->
+        <ImageView
+            android:id="@+id/imgWisata"
+            android:layout_width="0dp"
+            android:layout_height="240dp"
+            android:src="@drawable/wisata"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/foto_wisata"
+            android:layout_marginTop="16dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintTop_toBottomOf="@id/tvJudulDestinasi"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- NAMA TEMPAT -->
+        <TextView
+            android:id="@+id/tvNamaTempat"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/raja_ampat"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#01579B"
+            android:layout_marginTop="12dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintTop_toBottomOf="@id/imgWisata"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- LOKASI -->
+        <TextView
+            android:id="@+id/tvLokasi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/lokasi_kabupaten_raja_ampat_papua_barat_daya"
+            android:textSize="13sp"
+            android:textColor="#555555"
+            android:layout_marginTop="5dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintTop_toBottomOf="@id/tvNamaTempat"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- DIVIDER -->
+        <View
+            android:id="@+id/dividerWisata"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:background="#64B5F6"
+            android:layout_marginTop="12dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintTop_toBottomOf="@id/tvLokasi"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- LABEL KEUNIKAN -->
+        <TextView
+            android:id="@+id/tvLabelKeunikan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/keunikan_tempat"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#01579B"
+            android:layout_marginTop="12dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintTop_toBottomOf="@id/dividerWisata"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- DESKRIPSI KEUNIKAN -->
+        <TextView
+            android:id="@+id/tvKeunikan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/raja_ampat_dikenal_sebagai_surga_bawah_laut_terbaik_di_dunia_dengan_tingkat_biodiversitas_tertinggi_di_bumi_terdapat_lebih_dari_1_500_spesies_ikan_dan_537_jenis_terumbu_karang_yang_menghuni_perairan_jernih_berwarna_toska_nya_n_nselain_menyelam_dan_snorkeling_kelas_dunia_raja_ampat_juga_menawarkan_panorama_gugusan_pulau_karst_yang_dramatis_pantai_berpasir_putih_tersembunyi_dan_budaya_masyarakat_papua_yang_masih_terjaga_keasliannya"
+            android:textSize="14sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintWidth_max="480dp"
+            app:layout_constraintTop_toBottomOf="@id/tvLabelKeunikan"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- CARD INFO -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginHorizontal="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardBackgroundColor="#E3F2FD"
+            app:cardElevation="2dp"
+            app:layout_constraintTop_toBottomOf="@id/tvKeunikan"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tipe_wisata_alam_amp_bawah_laut"
+                    android:textSize="13sp"
+                    android:textColor="#333333" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/akses_via_sorong_penerbangan_dari_jakarta_4_jam"
+                    android:textSize="13sp"
+                    android:textColor="#333333"
+                    android:layout_marginTop="5dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/waktu_terbaik_oktober_april"
+                    android:textSize="13sp"
+                    android:textColor="#333333"
+                    android:layout_marginTop="5dp" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- BUTTON KEMBALI -->
+        <Button
+            android:id="@+id/btnKembali"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/kembali_ke_makanan_favorit"
+            android:textSize="14sp"
+            android:backgroundTint="#01579B"
+            android:paddingVertical="14dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintWidth_max="320dp"
+            app:layout_constraintTop_toBottomOf="@id/cardInfo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

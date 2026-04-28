@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">MakananFavorit</string>
+    <string name="makanan_favorit_saya">Makanan Favorit Saya</string>
+    <string name="foto_makanan">Foto Makanan</string>
+    <string name="rendang_sapi">Rendang Sapi</string>
+    <string name="logo_upnvj">Logo UPNVJ</string>
+    <string name="universitas_pembangunan_nasional_nveteran_jakarta">Universitas Pembangunan Nasional\nVeteran Jakarta</string>
+    <string name="destinasi_wisata_impian">Destinasi Wisata Impian</string>
+    <string name="kembali_ke_makanan_favorit">← Kembali ke Makanan Favorit</string>
+    <string name="waktu_terbaik_oktober_april">📅 Waktu Terbaik: Oktober – April</string>
+    <string name="asal_sumatera_barat_indonesia">📍 Asal: Sumatera Barat, Indonesia</string>
+    <string name="harga_rp_35_000_rp_75_000">💰 Harga: Rp 35.000 – Rp 75.000</string>
+    <string name="tujuan_destinasi_wisata_impian">🏝️ Tujuan Destinasi Wisata Impian</string>
+    <string name="rendang_adalah_masakan_khas_minangkabau_yang_kaya_rempah_dan_dimasak_dalam_waktu_lama_hingga_bumbu_meresap_sempurna_saya_menyukai_rendang_karena_cita_rasanya_yang_kompleks_perpaduan_pedas_gurih_dan_sedikit_manis_dari_santan_yang_mengental_n_nkeunikannya_terletak_pada_proses_memasak_yang_bisa_memakan_waktu_4_8_jam_menghasilkan_daging_empuk_yang_tidak_mudah_basi_rendang_terpilih_sebagai_salah_satu_makanan_terlezat_di_dunia_versi_cnn_travel_setiap_gigitan_membawa_kehangatan_rempah_seperti_serai_lengkuas_dan_cabai_yang_berpadu_sempurna">Rendang adalah masakan khas Minangkabau yang kaya rempah dan dimasak dalam waktu lama hingga bumbu meresap sempurna. Saya menyukai rendang karena cita rasanya yang kompleks — perpaduan pedas, gurih, dan sedikit manis dari santan yang mengental.\n\nKeunikannya terletak pada proses memasak yang bisa memakan waktu 4–8 jam, menghasilkan daging empuk yang tidak mudah basi. Rendang terpilih sebagai salah satu makanan terlezat di dunia versi CNN Travel. Setiap gigitan membawa kehangatan rempah seperti serai, lengkuas, dan cabai yang berpadu sempurna.</string>
+    <string name="tentang_saya">Tentang Saya</string>
+    <string name="foto_profil">Foto Profil</string>
+    <string name="bela_negara_berkarya_nyata">Bela Negara, Berkarya Nyata</string>
+    <string name="lokasi_kabupaten_raja_ampat_papua_barat_daya">📍 Lokasi: Kabupaten Raja Ampat, Papua Barat Daya</string>
+    <string name="raja_ampat">🏝️ Raja Ampat</string>
+    <string name="raja_ampat_dikenal_sebagai_surga_bawah_laut_terbaik_di_dunia_dengan_tingkat_biodiversitas_tertinggi_di_bumi_terdapat_lebih_dari_1_500_spesies_ikan_dan_537_jenis_terumbu_karang_yang_menghuni_perairan_jernih_berwarna_toska_nya_n_nselain_menyelam_dan_snorkeling_kelas_dunia_raja_ampat_juga_menawarkan_panorama_gugusan_pulau_karst_yang_dramatis_pantai_berpasir_putih_tersembunyi_dan_budaya_masyarakat_papua_yang_masih_terjaga_keasliannya">Raja Ampat dikenal sebagai surga bawah laut terbaik di dunia dengan tingkat biodiversitas tertinggi di bumi. Terdapat lebih dari 1.500 spesies ikan dan 537 jenis terumbu karang yang menghuni perairan jernih berwarna toska-nya.\n\nSelain menyelam dan snorkeling kelas dunia, Raja Ampat juga menawarkan panorama gugusan pulau karst yang dramatis, pantai berpasir putih tersembunyi, dan budaya masyarakat Papua yang masih terjaga keasliannya.</string>
+    <string name="keunikan_tempat">✨ Keunikan Tempat</string>
+    <string name="foto_wisata">Foto Wisata</string>
+    <string name="tipe_wisata_alam_amp_bawah_laut"><![CDATA[🌊 Tipe: Wisata Alam & Bawah Laut]]></string>
+    <string name="akses_via_sorong_penerbangan_dari_jakarta_4_jam">✈️ Akses: Via Sorong (penerbangan dari Jakarta ~4 jam)</string>
+    <string name="mengapa_saya_suka">Mengapa Saya Suka?</string>
+    <string name="muhammad_ragil_hardika_nmahasiswa_d3_sistem_informasi_nupn_veteran_jakarta_nnim_2410501103">Muhammad Ragil Hardika\nMahasiswa D3 Sistem Informasi\nUPN Veteran Jakarta\nNIM: 2410501103</string>
+</resources>
